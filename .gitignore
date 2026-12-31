@@ -3,5 +3,6 @@ figures/*.pdf
 figures/*.png
 __pycache__/
 *.npz
+!data/geodesy/*.npz
 .DS_Store
 synthetic_river.csv
